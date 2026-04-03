@@ -1,0 +1,103 @@
+.v3-dyn-acad-main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 4rem 2rem 8rem;
+}
+
+.v3-dyn-acad-header {
+  text-align: center;
+  margin-bottom: 6rem;
+}
+
+.v3-dyn-acad-header h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+.v3-dyn-acad-header p {
+  color: #6b7280;
+  font-size: 1.25rem;
+}
+
+.v3-dyn-acad-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+  position: relative;
+}
+
+.v3-dyn-acad-timeline::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 30px; bottom: 0;
+  width: 4px;
+  background: #e5e7eb;
+  z-index: 0;
+}
+
+.v3-dyn-acad-node {
+  display: flex;
+  gap: 3rem;
+  position: relative;
+  z-index: 10;
+}
+
+.v3-dyn-acad-circle {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  border: 4px solid #fffaf5;
+}
+
+.bg-teal { background: #06b6d4; }
+.bg-coral { background: #f43f5e; }
+.bg-mustard { background: #f59e0b; }
+
+.v3-dyn-acad-content {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.03);
+  flex-grow: 1;
+}
+
+.v3-dyn-acad-badge {
+  font-weight: 800;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.v3-dyn-acad-content h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+.v3-dyn-acad-content p {
+  color: #6b7280;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .v3-dyn-acad-main { padding: 2.5rem 1.25rem 4rem; }
+  .v3-dyn-acad-header { margin-bottom: 3rem; }
+  .v3-dyn-acad-header h1 { font-size: 2.2rem; }
+  .v3-dyn-acad-header p { font-size: 1rem; }
+  .v3-dyn-acad-timeline { gap: 2rem; }
+  .v3-dyn-acad-node { gap: 1.25rem; }
+  .v3-dyn-acad-circle { width: 48px; height: 48px; }
+  .v3-dyn-acad-content { padding: 1.5rem; }
+  .v3-dyn-acad-content h2 { font-size: 1.4rem; }
+  .v3-dyn-acad-content p { font-size: 0.95rem; }
+  .v3-dyn-acad-timeline::before { left: 22px; }
+}

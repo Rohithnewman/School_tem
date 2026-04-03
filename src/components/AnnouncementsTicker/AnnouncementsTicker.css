@@ -1,0 +1,12 @@
+.ticker-bar { overflow: hidden; white-space: nowrap; padding: 0.6rem 0; font-size: 0.85rem; font-weight: 600; z-index: 99; }
+.ticker-bar.variant1 { background: #111827; color: #fbbf24; }
+.ticker-bar.variant2 { background: #8e44ad; color: white; text-transform: uppercase; letter-spacing: 1px; font-size: 0.75rem; }
+.ticker-bar.variant3 { background: #f43f5e; color: white; }
+.ticker-track { display: inline-block; animation: tickerScroll 30s linear infinite; }
+.ticker-bar:hover .ticker-track { animation-play-state: paused; }
+.ticker-text { display: inline-block; padding-left: 100%; }
+@keyframes tickerScroll { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+
+@media (max-width: 768px) {
+  .ticker-bar { font-size: 0.75rem; padding: 0.5rem 0; }
+}

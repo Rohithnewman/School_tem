@@ -1,0 +1,245 @@
+/* Dynamic Vibrant Variant CSS */
+.v3-dyn-container {
+  background-color: #fffaf5; /* Warm off-white */
+  font-family: 'Inter', sans-serif;
+  color: #1f2937;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+.v3-dyn-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 3rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.v3-dyn-logo {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #1f2937;
+  letter-spacing: -0.5px;
+}
+
+.v3-dyn-accent {
+  color: #f43f5e; /* Coral */
+}
+
+.v3-dyn-links {
+  display: flex;
+  gap: 2rem;
+  font-weight: 600;
+}
+
+.v3-dyn-links a {
+  color: #4b5563;
+  transition: color 0.2s;
+}
+
+.v3-dyn-links a:hover {
+  color: #06b6d4; /* Teal */
+}
+
+.v3-dyn-btn {
+  border-radius: 999px;
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.3s;
+}
+
+.v3-dyn-btn.primary {
+  background: #f43f5e;
+  color: white;
+  padding: 0.75rem 2rem;
+  box-shadow: 0 10px 20px rgba(244, 63, 94, 0.25);
+}
+
+.v3-dyn-btn.primary:hover {
+  background: #e11d48;
+  transform: translateY(-2px);
+  box-shadow: 0 15px 25px rgba(244, 63, 94, 0.3);
+}
+
+.v3-dyn-btn.secondary {
+  background: white;
+  color: #1f2937;
+  padding: 0.75rem 2rem;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.v3-dyn-btn.secondary:hover {
+  box-shadow: 0 15px 25px rgba(0,0,0,0.08);
+  transform: translateY(-2px);
+}
+
+.v3-dyn-btn.large {
+  padding: 1rem 2.5rem;
+  font-size: 1.1rem;
+}
+
+.v3-dyn-hero {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 6rem 3rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.v3-dyn-pill {
+  background: #fef08a; /* Soft Yellow */
+  color: #854d0e;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1.25rem;
+  border-radius: 99px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.v3-dyn-title {
+  font-size: 4.5rem;
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -2px;
+  margin-bottom: 1.5rem;
+}
+
+.v3-highlight-coral {
+  color: #f43f5e;
+  position: relative;
+  display: inline-block;
+}
+
+.v3-highlight-coral::after {
+  content: '';
+  position: absolute;
+  bottom: 10px;
+  left: 0;
+  width: 100%;
+  height: 12px;
+  background: #fef08a;
+  z-index: -1;
+  border-radius: 10px;
+}
+
+.v3-dyn-subtitle {
+  font-size: 1.25rem;
+  color: #6b7280;
+  margin-bottom: 3rem;
+  line-height: 1.6;
+}
+
+.v3-dyn-actions {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.v3-dyn-hero-visual {
+  position: relative;
+}
+
+.v3-dyn-blob-shape {
+  width: 100%;
+  aspect-ratio: 1;
+  background: #0ef;
+  border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+  overflow: hidden;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.1);
+}
+
+.v3-dyn-blob-shape img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.v3-dyn-floating-card {
+  position: absolute;
+  background: white;
+  padding: 1rem 1.5rem;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  animation: floatApp 4s ease-in-out infinite;
+}
+
+.v3-dyn-floating-card.top-right {
+  top: 10%;
+  right: -5%;
+  animation-delay: 1s;
+}
+
+.v3-dyn-floating-card.bottom-left {
+  bottom: 10%;
+  left: -10%;
+}
+
+.v3-dyn-floating-card div {
+  display: flex;
+  flex-direction: column;
+}
+
+.v3-dyn-floating-card strong {
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+.v3-dyn-floating-card span {
+  font-size: 0.8rem;
+  color: #6b7280;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+@keyframes floatApp {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0px); }
+}
+
+/* V3 Stats */
+.v3-dyn-stats { max-width: 1200px; margin: 0 auto; padding: 0 2rem 5rem; display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap; }
+.v3-dyn-stat-blob { background: white; padding: 2rem 3rem; border-radius: 25px; text-align: center; box-shadow: 0 10px 25px rgba(0,0,0,0.04); transition: transform 0.3s; }
+.v3-dyn-stat-blob:hover { transform: translateY(-5px); }
+.v3-dyn-stat-blob strong { display: block; font-size: 2rem; font-weight: 800; color: #f43f5e; }
+.v3-dyn-stat-blob span { font-size: 0.85rem; color: #6b7280; font-weight: 600; text-transform: uppercase; }
+
+/* V3 Testimonials */
+.v3-dyn-testimonials { max-width: 1200px; margin: 0 auto; padding: 0 2rem 6rem; text-align: center; }
+.v3-dyn-testimonials h2 { font-size: 2.5rem; font-weight: 800; margin-bottom: 3rem; }
+.v3-dyn-testimonials-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 2rem; }
+.v3-dyn-testimonial-card { background: white; padding: 2.5rem; border-radius: 25px; box-shadow: 0 10px 25px rgba(0,0,0,0.04); text-align: left; transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1); }
+.v3-dyn-testimonial-card:hover { transform: translateY(-8px); box-shadow: 0 20px 40px rgba(0,0,0,0.08); }
+.v3-dyn-testimonial-card p { font-style: italic; color: #4b5563; line-height: 1.6; margin-bottom: 1.5rem; }
+.v3-dyn-testi-author { display: flex; align-items: center; gap: 1rem; }
+.v3-dyn-testi-author img { width: 45px; height: 45px; border-radius: 50%; object-fit: cover; }
+.v3-dyn-testi-author strong { display: block; font-size: 0.95rem; }
+.v3-dyn-testi-author span { color: #9ca3af; font-size: 0.8rem; }
+
+@media (max-width: 768px) {
+  .v3-dyn-hero { grid-template-columns: 1fr; text-align: center; padding: 3rem 1.25rem; }
+  .v3-dyn-hero h1 { font-size: 2.5rem; }
+  .v3-dyn-hero p { font-size: 1rem; }
+  .v3-dyn-floating-card { display: none; }
+  .v3-dyn-stats { padding: 0 1.25rem 3rem; gap: 1rem; }
+  .v3-dyn-stat-blob { padding: 1.5rem 2rem; }
+  .v3-dyn-stat-blob strong { font-size: 1.5rem; }
+  .v3-dyn-testimonials { padding: 0 1.25rem 4rem; }
+  .v3-dyn-testimonials h2 { font-size: 1.8rem; margin-bottom: 2rem; }
+  .v3-dyn-testimonials-grid { grid-template-columns: 1fr; }
+  .v3-dyn-testimonial-card { padding: 1.75rem; }
+}

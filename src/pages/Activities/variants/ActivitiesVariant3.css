@@ -1,0 +1,20 @@
+.v3-dyn-act-main { max-width: 1200px; margin: 0 auto; padding: 4rem 2rem 8rem; }
+.v3-dyn-act-header { text-align: center; margin-bottom: 4rem; }
+.v3-dyn-act-header h1 { font-size: 3.5rem; font-weight: 800; }
+.v3-dyn-act-header p { color: #6b7280; font-size: 1.2rem; }
+.v3-act-section { margin-bottom: 4rem; }
+.v3-act-section h2 { font-size: 1.8rem; font-weight: 800; margin-bottom: 2rem; text-align: center; }
+.v3-act-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 2rem; }
+.v3-dyn-act-blob { background: white; padding: 2.5rem; border-radius: 30px; box-shadow: 0 15px 30px rgba(0,0,0,0.04); text-align: center; transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1); }
+.v3-dyn-act-blob:hover { transform: translateY(-10px) scale(1.02); box-shadow: 0 25px 50px rgba(0,0,0,0.08); }
+.v3-act-icon { font-size: 3rem; display: block; margin-bottom: 1rem; }
+.v3-dyn-act-blob h3 { font-size: 1.2rem; font-weight: 800; margin-bottom: 0.5rem; }
+.v3-dyn-act-blob p { color: #6b7280; font-weight: 500; line-height: 1.5; }
+@media (max-width: 768px) {
+  .v3-dyn-act-main { padding: 2.5rem 1.25rem 4rem; }
+  .v3-dyn-act-header h1 { font-size: 2.2rem; }
+  .v3-dyn-act-header p { font-size: 1rem; }
+  .v3-act-grid { grid-template-columns: 1fr; }
+  .v3-dyn-act-blob { padding: 1.75rem; border-radius: 20px; }
+  .v3-act-section h2 { font-size: 1.4rem; }
+}

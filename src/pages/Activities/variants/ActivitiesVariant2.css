@@ -1,0 +1,19 @@
+.v2-act-container { font-family: 'Inter', sans-serif; min-height: 100vh; }
+.v2-act-hero { background: #1a252f; padding: 5rem 2rem; color: white; text-align: center; }
+.v2-act-hero h1 { font-size: 2.5rem; font-weight: 300; letter-spacing: 1px; }
+.v2-act-body { max-width: 1000px; margin: 3rem auto 8rem; padding: 0 2rem; }
+.v2-act-body h2 { font-family: 'Merriweather', serif; color: #2c3e50; margin: 3rem 0 1.5rem; font-size: 1.6rem; border-bottom: 2px solid #ecf0f1; padding-bottom: 0.5rem; }
+.v2-act-table { width: 100%; border-collapse: collapse; margin-bottom: 2rem; }
+.v2-act-table th { text-align: left; padding: 1rem; background: #f8f9fa; font-weight: 700; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 1px; color: #7f8c8d; border-bottom: 2px solid #ecf0f1; }
+.v2-act-table td { padding: 1rem; border-bottom: 1px solid #ecf0f1; }
+.v2-act-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem; }
+.v2-act-item { background: #fdfdfd; padding: 2rem; border-top: 4px solid #8e44ad; box-shadow: 0 3px 10px rgba(0,0,0,0.04); }
+.v2-act-item h3 { font-family: 'Merriweather', serif; font-size: 1.1rem; color: #2c3e50; margin-bottom: 0.5rem; }
+.v2-act-item p { color: #7f8c8d; line-height: 1.6; font-size: 0.95rem; }
+@media (max-width: 768px) {
+  .v2-act-hero { padding: 3rem 1.25rem; }
+  .v2-act-hero h1 { font-size: 1.8rem; }
+  .v2-act-body { margin: 2rem auto 4rem; padding: 0 1.25rem; overflow-x: auto; }
+  .v2-act-list { grid-template-columns: 1fr; }
+  .v2-act-table { min-width: 400px; }
+}

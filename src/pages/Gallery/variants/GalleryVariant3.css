@@ -1,0 +1,105 @@
+.v3-dyn-gal-main {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 4rem 3rem 8rem;
+}
+
+.v3-dyn-gal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 4rem;
+}
+
+.v3-dyn-gal-header h1 {
+  font-size: 4rem;
+  font-weight: 800;
+}
+
+.v3-dyn-gal-tabs {
+  display: flex;
+  background: white;
+  padding: 0.5rem;
+  border-radius: 99px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.v3-dyn-tab {
+  border: none;
+  background: transparent;
+  padding: 0.5rem 1.5rem;
+  border-radius: 99px;
+  font-weight: 700;
+  cursor: pointer;
+  color: #6b7280;
+  transition: all 0.3s;
+}
+
+.v3-dyn-tab.active, .v3-dyn-tab:hover {
+  background: #f43f5e;
+  color: white;
+}
+
+.v3-dyn-gal-masonry {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+  grid-auto-flow: dense;
+}
+
+.v3-dyn-gal-item {
+  position: relative;
+  border-radius: 30px;
+  overflow: hidden;
+  height: 300px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.05);
+  cursor: pointer;
+}
+
+.v3-dyn-gal-item.large {
+  grid-row: span 2;
+  height: 632px;
+}
+
+.v3-dyn-gal-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s;
+}
+
+.v3-dyn-gal-item:hover img {
+  transform: scale(1.05);
+}
+
+.v3-dyn-gal-caption {
+  position: absolute;
+  bottom: 1.5rem;
+  left: 1.5rem;
+  background: white;
+  padding: 0.5rem 1.25rem;
+  border-radius: 99px;
+  font-weight: 800;
+  color: #1f2937;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  transform: translateY(20px);
+  opacity: 0;
+  transition: all 0.3s ease;
+}
+
+.v3-dyn-gal-item:hover .v3-dyn-gal-caption {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+@media (max-width: 768px) {
+  .v3-dyn-gal-main { padding: 2.5rem 1.25rem 4rem; }
+  .v3-dyn-gal-header { flex-direction: column; align-items: flex-start; gap: 1.5rem; margin-bottom: 2rem; }
+  .v3-dyn-gal-header h1 { font-size: 2.5rem; }
+  .v3-dyn-gal-tabs { flex-wrap: wrap; gap: 0.25rem; }
+  .v3-dyn-tab { padding: 0.4rem 1rem; font-size: 0.8rem; }
+  .v3-dyn-gal-masonry { grid-template-columns: 1fr; gap: 1rem; }
+  .v3-dyn-gal-item { height: 220px; border-radius: 16px; }
+  .v3-dyn-gal-item.large { grid-row: span 1; height: 280px; }
+  .v3-dyn-gal-caption { opacity: 1; transform: translateY(0); font-size: 0.85rem; padding: 0.4rem 1rem; }
+}

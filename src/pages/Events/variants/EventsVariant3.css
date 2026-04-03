@@ -1,0 +1,125 @@
+.v3-dyn-events-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 2rem 8rem;
+}
+
+.v3-dyn-events-header {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 5rem;
+}
+
+.v3-dyn-events-header h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+  letter-spacing: -1px;
+  margin-bottom: 1.5rem;
+}
+
+.v3-highlight-teal {
+  color: #06b6d4;
+  position: relative;
+  display: inline-block;
+}
+
+.v3-highlight-teal::after {
+  content: '';
+  position: absolute;
+  bottom: 8px;
+  left: 0;
+  width: 100%;
+  height: 10px;
+  background: #fca5a5;
+  z-index: -1;
+  border-radius: 10px;
+}
+
+.v3-dyn-events-header p {
+  font-size: 1.2rem;
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+.v3-dyn-events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 3rem;
+}
+
+.v3-dyn-event-card {
+  background: white;
+  border-radius: 30px;
+  padding: 1.5rem;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.04);
+  transition: transform 0.3s;
+}
+
+.v3-dyn-event-card:hover {
+  transform: translateY(-10px);
+}
+
+.v3-dyn-ecard-img {
+  width: 100%;
+  height: 250px;
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+  margin-bottom: 1.5rem;
+}
+
+.v3-dyn-ecard-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.v3-dyn-ecard-date-badge {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: #f43f5e;
+  color: white;
+  min-width: 60px;
+  height: 60px;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 20px rgba(244, 63, 94, 0.3);
+}
+
+.v3-dyn-ecard-date-badge strong {
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.v3-dyn-ecard-date-badge span {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.v3-dyn-ecard-body h2 {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #1f2937;
+  margin-bottom: 0.5rem;
+}
+
+.v3-dyn-ecard-body p {
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .v3-dyn-events-main { padding: 2.5rem 1.25rem 4rem; }
+  .v3-dyn-events-header { margin-bottom: 3rem; }
+  .v3-dyn-events-header h1 { font-size: 2.2rem; }
+  .v3-dyn-events-header p { font-size: 1rem; }
+  .v3-dyn-events-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+  .v3-dyn-ecard-img { height: 200px; }
+  .v3-dyn-ecard-body h2 { font-size: 1.25rem; }
+  .v3-dyn-event-card { border-radius: 20px; padding: 1rem; }
+}

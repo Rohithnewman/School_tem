@@ -1,0 +1,119 @@
+.v1-adm-container {
+  background-color: #f8fafc;
+  color: #111827;
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+}
+
+.v1-adm-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 6rem 2rem;
+  text-align: center;
+}
+
+.v1-adm-header {
+  max-width: 700px;
+  margin: 0 auto 5rem;
+}
+
+.v1-adm-header h1 {
+  font-size: 4rem;
+  font-weight: 800;
+  letter-spacing: -2px;
+  margin-bottom: 1.5rem;
+  font-family: 'Playfair Display', serif;
+}
+
+.v1-adm-header p {
+  font-size: 1.25rem;
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+.v1-adm-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3rem;
+  margin-bottom: 5rem;
+}
+
+.v1-step-card {
+  background: white;
+  padding: 4rem 2rem;
+  border-radius: 24px;
+  border: 1px solid #e5e7eb;
+  transition: transform 0.3s;
+}
+
+.v1-step-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+}
+
+.v1-step-icon {
+  width: 80px;
+  height: 80px;
+  background: #eff6ff;
+  color: #3b82f6;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 2rem;
+}
+
+.v1-step-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.v1-step-card p {
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+.v1-adm-cta {
+  background: white;
+  padding: 4rem;
+  border-radius: 24px;
+  border: 1px solid #e5e7eb;
+}
+
+.v1-adm-deadline {
+  margin-top: 1rem;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+/* Fee Structure */
+.v1-adm-fee-section { text-align: left; margin-bottom: 4rem; }
+.v1-adm-fee-section h2 { font-size: 1.8rem; font-weight: 800; margin-bottom: 2rem; text-align: center; }
+.v1-fee-table-wrap { overflow-x: auto; }
+.v1-fee-table { width: 100%; border-collapse: collapse; background: white; border-radius: 16px; overflow: hidden; border: 1px solid #e5e7eb; }
+.v1-fee-table thead { background: #111827; color: white; }
+.v1-fee-table th { padding: 1.25rem 1.5rem; text-align: left; font-weight: 700; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; }
+.v1-fee-table td { padding: 1.25rem 1.5rem; border-bottom: 1px solid #f1f5f9; font-size: 1rem; }
+.v1-fee-table tr:hover { background: #f8fafc; }
+.v1-fee-total { font-weight: 700; color: #3b82f6; font-size: 1.1rem; }
+.v1-fee-note { display: flex; align-items: center; gap: 0.5rem; color: #9ca3af; font-size: 0.85rem; margin-top: 1rem; justify-content: center; }
+
+/* Documents */
+.v1-adm-docs-section { text-align: left; margin-bottom: 4rem; }
+.v1-adm-docs-section h2 { font-size: 1.8rem; font-weight: 800; margin-bottom: 2rem; text-align: center; }
+.v1-docs-list { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; max-width: 800px; margin: 0 auto; }
+.v1-docs-list li { display: flex; align-items: center; gap: 0.75rem; padding: 1rem 1.5rem; background: white; border-radius: 12px; border: 1px solid #e5e7eb; font-size: 0.95rem; }
+.v1-doc-check { color: #10b981; flex-shrink: 0; }
+
+/* Age */
+.v1-adm-age-section { margin-bottom: 4rem; }
+.v1-adm-age-section h2 { font-size: 1.8rem; font-weight: 800; margin-bottom: 2rem; }
+.v1-age-grid { display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap; }
+.v1-age-card { background: white; padding: 1.5rem 2.5rem; border-radius: 16px; border: 1px solid #e5e7eb; text-align: center; }
+.v1-age-card strong { display: block; font-size: 1.1rem; margin-bottom: 0.25rem; }
+.v1-age-card span { color: #3b82f6; font-weight: 600; }
+
+@media (max-width: 768px) {
+  .v1-adm-steps { grid-template-columns: 1fr; }
+  .v1-docs-list { grid-template-columns: 1fr; }
+}

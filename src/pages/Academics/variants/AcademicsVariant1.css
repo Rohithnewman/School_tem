@@ -1,0 +1,17 @@
+.v1-acad-container { background-color: #f8fafc; color: #111827; font-family: 'Inter', sans-serif; min-height: 100vh; }
+.v1-acad-main { max-width: 1200px; margin: 0 auto; padding: 4rem 2rem 6rem; }
+.v1-acad-header { text-align: center; max-width: 700px; margin: 0 auto 4rem; }
+.v1-acad-header h1 { font-size: clamp(2rem, 5vw, 3.5rem); font-family: 'Playfair Display', serif; margin-bottom: 1rem; }
+.v1-acad-header p { font-size: clamp(0.95rem, 2vw, 1.25rem); color: #6b7280; line-height: 1.6; }
+.v1-acad-stages { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem; }
+.v1-acad-stage-card { background: white; padding: 2.5rem; border-radius: 20px; border: 1px solid #e5e7eb; transition: all 0.3s; }
+.v1-acad-stage-card:hover { transform: translateY(-5px); box-shadow: 0 15px 30px rgba(0,0,0,0.04); }
+.v1-acad-stage-card h3 { font-size: 1.4rem; margin-bottom: 0.5rem; }
+.v1-acad-grades { display: block; color: #3b82f6; font-weight: 600; margin-bottom: 1.25rem; font-size: 0.9rem; }
+.v1-acad-stage-card p { color: #4b5563; line-height: 1.6; }
+
+@media (max-width: 768px) {
+  .v1-acad-main { padding: 2.5rem 1.25rem 4rem; }
+  .v1-acad-stages { grid-template-columns: 1fr; }
+  .v1-acad-stage-card { padding: 2rem 1.5rem; }
+}

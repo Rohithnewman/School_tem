@@ -1,0 +1,54 @@
+.v3-dyn-fac-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 2rem 8rem;
+}
+
+.v3-dyn-fac-header {
+  text-align: center;
+  margin-bottom: 5rem;
+}
+
+.v3-dyn-fac-header h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+.v3-dyn-fac-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.v3-dyn-fac-card {
+  padding: 3rem 2rem;
+  border-radius: 30px;
+  color: white;
+  transition: transform 0.3s;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 250px;
+}
+
+.v3-dyn-fac-card:hover {
+  transform: scale(1.05);
+}
+
+.v3-dyn-fac-card h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+.v3-fac-pill {
+  background: rgba(255,255,255,0.2);
+  padding: 0.5rem 1rem;
+  border-radius: 99px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  display: inline-block;
+  align-self: flex-start;
+}

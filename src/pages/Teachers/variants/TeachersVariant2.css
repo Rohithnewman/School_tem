@@ -1,0 +1,78 @@
+.v2-tch-hero {
+  background: #1a252f;
+  padding: 5rem 2rem;
+  color: white;
+  text-align: center;
+}
+
+.v2-tch-hero h1 {
+  font-size: 2.5rem;
+  font-weight: 300;
+  letter-spacing: 1px;
+}
+
+.v2-tch-body {
+  max-width: 1200px;
+  margin: 4rem auto 8rem;
+  padding: 0 2rem;
+}
+
+.v2-directory-table {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.v2-directory-table th {
+  background: #8e44ad;
+  color: white;
+  text-align: left;
+  padding: 1.5rem 1rem;
+  font-family: 'Inter', sans-serif;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+}
+
+.v2-directory-table td {
+  padding: 1.5rem 1rem;
+  border-bottom: 1px solid #ecf0f1;
+  vertical-align: middle;
+}
+
+.v2-directory-table tr:hover {
+  background: #f9fafb;
+}
+
+.v2-tch-name {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  min-width: 250px;
+}
+
+.v2-tch-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-size: cover;
+  background-position: center;
+  border: 2px solid #ecf0f1;
+}
+
+.v2-tch-bio-cell {
+  max-width: 400px;
+  color: #7f8c8d;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .v2-tch-hero { padding: 3rem 1.25rem; }
+  .v2-tch-hero h1 { font-size: 1.8rem; }
+  .v2-tch-body { margin: 2rem auto 4rem; padding: 0 1rem; overflow-x: auto; }
+  .v2-directory-table { min-width: 600px; }
+  .v2-tch-name { min-width: 180px; }
+  .v2-tch-bio-cell { max-width: 250px; }
+}

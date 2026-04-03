@@ -1,0 +1,119 @@
+.v1-tch-container {
+  background-color: #ffffff;
+  color: #111827;
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+}
+
+.v1-tch-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 6rem 2rem 10rem;
+}
+
+.v1-tch-header {
+  text-align: center;
+  margin-bottom: 5rem;
+}
+
+.v1-tch-header h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  margin-bottom: 1rem;
+  font-family: 'Playfair Display', serif;
+}
+
+.v1-tch-header p {
+  font-size: 1.25rem;
+  color: #6b7280;
+}
+
+.v1-tch-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 3rem;
+}
+
+.v1-tch-card {
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s;
+}
+
+.v1-tch-card:hover {
+  transform: translateY(-8px);
+}
+
+.v1-tch-img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border-radius: 16px;
+  margin-bottom: 1.5rem;
+}
+
+.v1-tch-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s;
+}
+
+.v1-tch-card:hover .v1-tch-img img {
+  transform: scale(1.05);
+}
+
+.v1-tch-info h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.v1-tch-dept {
+  color: #3b82f6;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.v1-tch-info p {
+  color: #4b5563;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.v1-tch-socials {
+  display: flex;
+  gap: 1rem;
+}
+
+.v1-tch-socials a {
+  color: #9ca3af;
+  background: #f3f4f6;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+}
+
+.v1-tch-socials a:hover {
+  color: white;
+  background: #111827;
+}
+
+@media (max-width: 768px) {
+  .v1-tch-main { padding: 2.5rem 1.25rem 4rem; }
+  .v1-tch-header h1 { font-size: 2.2rem; }
+  .v1-tch-header p { font-size: 1rem; }
+  .v1-tch-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .v1-tch-img { max-height: 320px; }
+  .v1-tch-info h3 { font-size: 1.25rem; }
+  .v1-tch-socials a { width: 44px; height: 44px; }
+}

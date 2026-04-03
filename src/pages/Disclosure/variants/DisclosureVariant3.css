@@ -1,0 +1,11 @@
+.v3-dyn-disc-main { max-width: 1200px; margin: 0 auto; padding: 4rem 2rem 8rem; }
+.v3-dyn-disc-header { text-align: center; margin-bottom: 4rem; }
+.v3-disc-icon { color: #06b6d4; margin-bottom: 1rem; }
+.v3-dyn-disc-header h1 { font-size: 3.5rem; font-weight: 800; }
+.v3-dyn-disc-header p { color: #6b7280; font-size: 1.2rem; }
+.v3-disc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.5rem; }
+.v3-disc-card { background: white; padding: 2rem; border-radius: 25px; box-shadow: 0 10px 25px rgba(0,0,0,0.04); text-align: center; transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1); }
+.v3-disc-card:hover { transform: translateY(-8px); box-shadow: 0 20px 40px rgba(0,0,0,0.08); }
+.v3-disc-label { display: block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; color: #06b6d4; letter-spacing: 1px; margin-bottom: 0.5rem; }
+.v3-disc-card strong { font-size: 1.2rem; color: #1f2937; }
+@media (max-width: 768px) { .v3-disc-grid { grid-template-columns: 1fr 1fr; } }

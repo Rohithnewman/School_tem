@@ -1,0 +1,29 @@
+.v1-results-container { background: #fff; min-height: 100vh; font-family: 'Inter', sans-serif; }
+.v1-results-main { max-width: 1200px; margin: 0 auto; padding: 5rem 2rem 8rem; }
+.v1-results-header { text-align: center; margin-bottom: 4rem; }
+.v1-results-header h1 { font-size: 3rem; font-family: 'Playfair Display', serif; }
+.v1-results-header p { color: #6b7280; font-size: 1.1rem; }
+.v1-results-toppers h2, .v1-competitive-section h2 { font-size: 1.8rem; margin-bottom: 2rem; border-bottom: 2px solid #eff6ff; padding-bottom: 0.5rem; }
+.v1-results-grid { display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 5rem; }
+.v1-result-card { display: flex; gap: 2rem; align-items: center; background: #f8fafc; padding: 2rem; border-radius: 20px; border: 1px solid #e5e7eb; transition: all 0.3s; }
+.v1-result-card:hover { border-color: #3b82f6; }
+.v1-topper-img { width: 80px; height: 80px; border-radius: 50%; object-fit: cover; border: 3px solid #3b82f6; flex-shrink: 0; }
+.v1-result-year { font-size: 0.8rem; color: #3b82f6; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; }
+.v1-result-info h3 { font-size: 1.3rem; margin: 0.25rem 0 1rem; }
+.v1-result-stats { display: flex; gap: 2rem; }
+.v1-result-stats div { text-align: center; }
+.v1-result-stats strong { display: block; font-size: 1.4rem; color: #111827; }
+.v1-result-stats span { font-size: 0.8rem; color: #9ca3af; }
+.v1-topper-name { margin-top: 1rem; display: flex; align-items: center; gap: 0.5rem; color: #d97706; font-weight: 600; }
+.v1-comp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.5rem; }
+.v1-comp-card { background: #f8fafc; padding: 2.5rem; border-radius: 20px; text-align: center; border: 1px solid #e5e7eb; }
+.v1-comp-icon { color: #3b82f6; margin-bottom: 1rem; }
+.v1-comp-card h3 { font-size: 1.3rem; margin-bottom: 0.5rem; }
+.v1-comp-rank { color: #10b981; font-weight: 700; margin-top: 0.5rem; }
+@media (max-width: 768px) {
+  .v1-results-main { padding: 2.5rem 1.25rem 4rem; }
+  .v1-results-header h1 { font-size: 2rem; }
+  .v1-result-card { flex-direction: column; text-align: center; padding: 1.5rem; }
+  .v1-result-stats { justify-content: center; flex-wrap: wrap; gap: 1rem; }
+  .v1-comp-grid { grid-template-columns: 1fr; }
+}

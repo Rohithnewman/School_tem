@@ -1,0 +1,143 @@
+.v3-dyn-adm-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 2rem 8rem;
+}
+
+.v3-dyn-adm-hero {
+  text-align: center;
+  margin-bottom: 6rem;
+}
+
+.v3-dyn-adm-hero h1 {
+  font-size: 4rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+.v3-dyn-adm-tag {
+  display: inline-block;
+  background: white;
+  padding: 0.75rem 2rem;
+  border-radius: 99px;
+  font-weight: 700;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+  color: #4b5563;
+}
+
+.v3-highlight-mustard {
+  color: #f59e0b;
+  position: relative;
+}
+
+.v3-highlight-mustard::after {
+  content: '';
+  position: absolute;
+  bottom: 8px;
+  left: 0;
+  width: 100%;
+  height: 12px;
+  background: #fef08a;
+  z-index: -1;
+  border-radius: 10px;
+}
+
+.v3-dyn-steps-track {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3rem;
+  position: relative;
+}
+
+.v3-dyn-steps-track::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 10%;
+  right: 10%;
+  height: 4px;
+  background: #e5e7eb;
+  z-index: 0;
+}
+
+.v3-dyn-step-card {
+  background: white;
+  padding: 3rem 2rem;
+  border-radius: 30px;
+  text-align: center;
+  position: relative;
+  z-index: 10;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+  transition: transform 0.3s;
+}
+
+.v3-dyn-step-card:hover {
+  transform: translateY(-10px);
+}
+
+.v3-dyn-step-num {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: white;
+  margin: 0 auto 2rem;
+  border: 6px solid #fffaf5;
+}
+
+.bg-teal { background: #06b6d4; }
+.bg-coral { background: #f43f5e; }
+.bg-mustard { background: #f59e0b; }
+
+.text-teal { color: #06b6d4; }
+.text-coral { color: #f43f5e; }
+.text-mustard { color: #f59e0b; }
+
+.v3-dyn-step-card h3 {
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+.v3-dyn-step-card p {
+  color: #6b7280;
+  margin-bottom: 2rem;
+}
+
+.v3-dyn-step-icon {
+  margin: 0 auto;
+  opacity: 0.2;
+}
+
+.v3-dyn-adm-cta-box {
+  margin-top: 6rem;
+  background: white;
+  padding: 4rem;
+  text-align: center;
+  border-radius: 40px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+}
+
+.v3-dyn-adm-cta-box h2 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 768px) {
+  .v3-dyn-adm-main { padding: 2.5rem 1.25rem 4rem; }
+  .v3-dyn-adm-hero { margin-bottom: 3rem; }
+  .v3-dyn-adm-hero h1 { font-size: 2.5rem; }
+  .v3-dyn-adm-tag { padding: 0.5rem 1.25rem; font-size: 0.85rem; }
+  .v3-dyn-steps-track { grid-template-columns: 1fr; gap: 1.5rem; }
+  .v3-dyn-steps-track::before { display: none; }
+  .v3-dyn-step-card { padding: 2rem 1.5rem; border-radius: 20px; }
+  .v3-dyn-step-num { width: 48px; height: 48px; font-size: 1.2rem; }
+  .v3-dyn-step-card h3 { font-size: 1.25rem; }
+  .v3-dyn-adm-cta-box { padding: 2.5rem 1.5rem; margin-top: 3rem; border-radius: 24px; }
+  .v3-dyn-adm-cta-box h2 { font-size: 1.8rem; }
+}

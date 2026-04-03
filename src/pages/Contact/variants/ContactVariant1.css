@@ -1,0 +1,141 @@
+.v1-contact-container {
+  background-color: #f8fafc;
+  color: #111827;
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+}
+
+.v1-contact-main {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 6rem 2rem 10rem;
+}
+
+.v1-contact-header {
+  text-align: center;
+  margin-bottom: 5rem;
+}
+
+.v1-contact-header h1 {
+  font-size: 3.5rem;
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 1rem;
+}
+
+.v1-contact-header p {
+  font-size: 1.25rem;
+  color: #6b7280;
+}
+
+.v1-contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 4rem;
+}
+
+.v1-contact-info-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-content: start;
+}
+
+.v1-contact-card {
+  background: white;
+  padding: 2.5rem 2rem;
+  border-radius: 20px;
+  border: 1px solid #e5e7eb;
+}
+
+.v1-c-icon {
+  color: #3b82f6;
+  margin-bottom: 1.5rem;
+}
+
+.v1-contact-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.v1-contact-card p {
+  color: #6b7280;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+.v1-contact-form-col {
+  background: white;
+  padding: 4rem;
+  border-radius: 30px;
+  border: 1px solid #e5e7eb;
+}
+
+.v1-contact-form h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.v1-form-group {
+  margin-bottom: 1.5rem;
+}
+
+.v1-form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #4b5563;
+}
+
+.v1-form-group input, 
+.v1-form-group select, 
+.v1-form-group textarea {
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 1rem;
+  background: #f8fafc;
+}
+
+.v1-form-group input:focus, 
+.v1-form-group select:focus, 
+.v1-form-group textarea:focus {
+  outline: none;
+  border-color: #3b82f6;
+  background: white;
+}
+
+.v1-contact-btn {
+  background: #111827;
+  color: white;
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 99px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  width: 100%;
+  transition: opacity 0.3s;
+}
+
+.v1-contact-btn:hover {
+  opacity: 0.8;
+}
+
+@media (max-width: 992px) {
+  .v1-contact-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .v1-contact-form-col { padding: 2rem 1.5rem; }
+}
+@media (max-width: 768px) {
+  .v1-contact-main { padding: 2.5rem 1.25rem 4rem; }
+  .v1-contact-header { margin-bottom: 3rem; }
+  .v1-contact-header h1 { font-size: 2.2rem; }
+  .v1-contact-header p { font-size: 1rem; }
+  .v1-contact-info-col { grid-template-columns: 1fr; gap: 1rem; }
+  .v1-contact-card { padding: 1.75rem 1.5rem; }
+  .v1-contact-form h2 { font-size: 1.5rem; }
+  .v1-form-group input, .v1-form-group select, .v1-form-group textarea { font-size: 16px; }
+  .v1-contact-map { margin-top: 2rem; }
+  .v1-contact-map h2 { font-size: 1.4rem; }
+}

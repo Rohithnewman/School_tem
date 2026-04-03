@@ -1,0 +1,30 @@
+.v3-dyn-notices-main { max-width: 1200px; margin: 0 auto; padding: 4rem 2rem 8rem; }
+.v3-dyn-notices-header { text-align: center; margin-bottom: 3rem; }
+.v3-dyn-notices-header h1 { font-size: 3.5rem; font-weight: 800; }
+.v3-dyn-notices-header p { color: #6b7280; font-size: 1.2rem; }
+.v3-dyn-notice-pills { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; margin-bottom: 3rem; }
+.v3-dyn-pill { padding: 0.6rem 1.5rem; border-radius: 99px; border: 2px solid #e5e7eb; background: white; font-weight: 700; text-transform: capitalize; cursor: pointer; transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1); }
+.v3-dyn-pill.active, .v3-dyn-pill:hover { background: #f43f5e; color: white; border-color: #f43f5e; transform: scale(1.05); }
+.v3-dyn-notices-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 2rem; }
+.v3-dyn-notice-card { background: white; padding: 2.5rem; border-radius: 30px; box-shadow: 0 15px 30px rgba(0,0,0,0.04); position: relative; transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1); }
+.v3-dyn-notice-card:hover { transform: translateY(-10px); box-shadow: 0 25px 50px rgba(0,0,0,0.08); }
+.v3-dyn-notice-card.v3-emergency { border: 2px solid #ef4444; background: #fff5f5; }
+.v3-bell { color: #06b6d4; margin-bottom: 1rem; }
+.v3-dyn-cat-tag { display: inline-block; padding: 0.3rem 0.8rem; border-radius: 99px; font-size: 0.7rem; font-weight: 800; text-transform: uppercase; margin-bottom: 1rem; }
+.v3-dyn-cat-tag.exam { background: #fef3c7; color: #d97706; }
+.v3-dyn-cat-tag.holiday { background: #ecfdf5; color: #10b981; }
+.v3-dyn-cat-tag.emergency { background: #fef2f2; color: #ef4444; }
+.v3-dyn-cat-tag.fee { background: #fce7f3; color: #ec4899; }
+.v3-dyn-cat-tag.competition { background: #ede9fe; color: #7c3aed; }
+.v3-dyn-cat-tag.general { background: #ecfdf5; color: #06b6d4; }
+.v3-dyn-notice-card h3 { font-size: 1.15rem; font-weight: 700; margin-bottom: 0.5rem; }
+.v3-dyn-notice-date { color: #9ca3af; font-size: 0.9rem; margin-bottom: 1.5rem; }
+.v3-dyn-btn.small { padding: 0.5rem 1.25rem; font-size: 0.85rem; }
+@media (max-width: 768px) {
+  .v3-dyn-notices-main { padding: 2.5rem 1.25rem 4rem; }
+  .v3-dyn-notices-header h1 { font-size: 2.2rem; }
+  .v3-dyn-notices-header p { font-size: 1rem; }
+  .v3-dyn-notices-grid { grid-template-columns: 1fr; }
+  .v3-dyn-notice-card { padding: 1.75rem; border-radius: 20px; }
+  .v3-dyn-pill { padding: 0.5rem 1.2rem; font-size: 0.8rem; }
+}

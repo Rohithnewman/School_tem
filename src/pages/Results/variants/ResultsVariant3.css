@@ -1,0 +1,33 @@
+.v3-dyn-results-main { max-width: 1200px; margin: 0 auto; padding: 4rem 2rem 8rem; }
+.v3-dyn-results-header { text-align: center; margin-bottom: 4rem; }
+.v3-dyn-results-header h1 { font-size: 3.5rem; font-weight: 800; }
+.v3-dyn-results-header p { color: #6b7280; font-size: 1.2rem; }
+.v3-dyn-toppers-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 2rem; margin-bottom: 5rem; }
+.v3-dyn-topper-card { background: white; padding: 2.5rem; border-radius: 30px; text-align: center; box-shadow: 0 15px 30px rgba(0,0,0,0.04); transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1); }
+.v3-dyn-topper-card:hover { transform: translateY(-10px); box-shadow: 0 25px 50px rgba(0,0,0,0.08); }
+.v3-dyn-topper-img { width: 70px; height: 70px; border-radius: 50%; object-fit: cover; border: 3px solid #f43f5e; margin-bottom: 1rem; }
+.v3-dyn-year-pill { display: inline-block; background: #ede9fe; color: #7c3aed; padding: 0.3rem 1rem; border-radius: 99px; font-size: 0.8rem; font-weight: 700; margin-bottom: 0.75rem; }
+.v3-dyn-topper-card h3 { font-size: 1.3rem; font-weight: 800; margin-bottom: 1rem; }
+.v3-dyn-score-row { display: flex; gap: 0.75rem; justify-content: center; margin-bottom: 1rem; }
+.v3-score-chip { padding: 0.5rem 1rem; border-radius: 15px; text-align: center; color: white; }
+.v3-score-chip strong { display: block; font-size: 1.1rem; }
+.v3-score-chip small { font-size: 0.7rem; font-weight: 600; }
+.bg-teal { background: #06b6d4; }
+.bg-mustard { background: #f59e0b; }
+.bg-coral { background: #f43f5e; }
+.v3-dyn-topper-label { display: flex; align-items: center; justify-content: center; gap: 0.5rem; color: #d97706; font-weight: 700; margin-top: 0.5rem; }
+.v3-dyn-comp-section h2 { font-size: 2rem; font-weight: 800; text-align: center; margin-bottom: 2rem; display: flex; align-items: center; justify-content: center; gap: 0.5rem; }
+.v3-dyn-comp-pills { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1.5rem; }
+.v3-dyn-comp-blob { background: white; padding: 2rem; border-radius: 25px; text-align: center; box-shadow: 0 10px 20px rgba(0,0,0,0.04); }
+.v3-dyn-comp-blob h3 { font-size: 1.3rem; font-weight: 800; margin-bottom: 0.5rem; }
+.v3-dyn-rank-highlight { display: inline-block; margin-top: 0.5rem; color: #10b981; font-weight: 800; font-size: 1rem; }
+@media (max-width: 768px) {
+  .v3-dyn-results-main { padding: 2.5rem 1.25rem 4rem; }
+  .v3-dyn-results-header h1 { font-size: 2.2rem; }
+  .v3-dyn-results-header p { font-size: 1rem; }
+  .v3-dyn-toppers-grid { grid-template-columns: 1fr; }
+  .v3-dyn-topper-card { padding: 1.75rem; border-radius: 20px; }
+  .v3-dyn-score-row { flex-wrap: wrap; }
+  .v3-dyn-comp-pills { grid-template-columns: 1fr; }
+  .v3-dyn-comp-section h2 { font-size: 1.5rem; }
+}

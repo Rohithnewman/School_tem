@@ -1,0 +1,13 @@
+.v1-disc-container { background: #fff; min-height: 100vh; font-family: 'Inter', sans-serif; }
+.v1-disc-main { max-width: 1200px; margin: 0 auto; padding: 5rem 2rem 8rem; }
+.v1-disc-header { text-align: center; margin-bottom: 4rem; }
+.v1-shield { color: #3b82f6; margin-bottom: 1rem; }
+.v1-disc-header h1 { font-size: 2.5rem; font-family: 'Playfair Display', serif; }
+.v1-disc-header p { color: #6b7280; font-size: 1.1rem; }
+.v1-disc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+.v1-disc-section { background: #f8fafc; padding: 2.5rem; border-radius: 20px; border: 1px solid #e5e7eb; }
+.v1-disc-section h2 { font-size: 1.3rem; margin-bottom: 1.5rem; color: #111827; border-bottom: 2px solid #eff6ff; padding-bottom: 0.5rem; }
+.v1-disc-section table { width: 100%; }
+.v1-disc-section th { text-align: left; padding: 0.75rem 0; color: #6b7280; font-weight: 600; font-size: 0.9rem; width: 40%; vertical-align: top; }
+.v1-disc-section td { padding: 0.75rem 0; font-size: 0.95rem; color: #111827; border-bottom: 1px solid #f1f5f9; }
+@media (max-width: 768px) { .v1-disc-grid { grid-template-columns: 1fr; } }

@@ -1,0 +1,25 @@
+.v2-notices-container { font-family: 'Inter', sans-serif; min-height: 100vh; }
+.v2-notices-hero { background: #1a252f; padding: 5rem 2rem; color: white; text-align: center; }
+.v2-notices-hero h1 { font-size: 2.5rem; font-weight: 300; letter-spacing: 1px; }
+.v2-notices-body { max-width: 1100px; margin: 3rem auto 8rem; padding: 0 2rem; }
+.v2-notice-cats { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 2rem; }
+.v2-cat-btn { padding: 0.5rem 1.25rem; border: 1px solid #bdc3c7; background: white; cursor: pointer; font-weight: 700; font-size: 0.75rem; letter-spacing: 1.5px; transition: all 0.2s; }
+.v2-cat-btn.active, .v2-cat-btn:hover { background: #8e44ad; color: white; border-color: #8e44ad; }
+.v2-notice-table { width: 100%; border-collapse: collapse; }
+.v2-notice-table thead { background: #f8f9fa; }
+.v2-notice-table th { text-align: left; padding: 1rem; font-weight: 700; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 1px; color: #7f8c8d; border-bottom: 2px solid #ecf0f1; }
+.v2-notice-table td { padding: 1.25rem 1rem; border-bottom: 1px solid #ecf0f1; font-size: 0.95rem; color: #2c3e50; }
+.v2-nt-date { color: #7f8c8d; white-space: nowrap; font-size: 0.85rem; }
+.v2-nt-type { padding: 0.2rem 0.7rem; border-radius: 3px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; background: #ecf0f1; }
+.v2-nt-type.emergency { background: #e74c3c; color: white; }
+.v2-nt-type.exam { background: #f39c12; color: white; }
+.v2-nt-type.holiday { background: #27ae60; color: white; }
+.v2-nt-dl { color: #8e44ad; font-weight: 700; text-decoration: none; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 1px; }
+.emergency-row { background: #fdf2f2; border-left: 4px solid #e74c3c; }
+@media (max-width: 768px) {
+  .v2-notices-hero { padding: 3rem 1.25rem; }
+  .v2-notices-hero h1 { font-size: 1.8rem; }
+  .v2-notices-body { margin: 2rem auto 4rem; padding: 0 1rem; overflow-x: auto; }
+  .v2-notice-table { font-size: 0.85rem; min-width: 500px; }
+  .v2-notice-table th:nth-child(3), .v2-notice-table td:nth-child(3) { display: none; }
+}

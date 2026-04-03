@@ -1,0 +1,88 @@
+/* Universal Navbar CSS */
+.global-navbar { width: 100%; transition: all 0.3s ease; z-index: 100; position: sticky; top: 0; }
+.navbar-container { max-width: 1400px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; }
+.navbar-brand a { text-decoration: none; display: flex; align-items: center; gap: 0.75rem; }
+.navbar-links > ul { display: flex; gap: 1.25rem; list-style: none; margin: 0; padding: 0; align-items: center; }
+.navbar-links a { text-decoration: none; transition: all 0.2s; }
+.hamburger-btn { display: none; background: none; border: none; cursor: pointer; z-index: 101; color: inherit; }
+.mobile-close-btn { display: none; background: none; border: none; cursor: pointer; position: absolute; top: 1.5rem; right: 2rem; color: inherit; }
+
+/* More Dropdown */
+.nav-more-wrapper { position: relative; }
+.nav-more-btn { background: none; border: 1px solid #e5e7eb; padding: 0.4rem 1rem; border-radius: 99px; cursor: pointer; display: flex; align-items: center; gap: 0.25rem; font-weight: 600; font-size: 0.85rem; transition: all 0.2s; }
+.nav-dropdown { position: absolute; top: 120%; right: 0; background: white; border-radius: 16px; box-shadow: 0 15px 40px rgba(0,0,0,0.12); padding: 0.75rem; min-width: 200px; display: none; z-index: 200; }
+.nav-dropdown.open { display: flex; flex-direction: column; gap: 0.25rem; animation: dropIn 0.2s ease-out; }
+.nav-dropdown li { list-style: none; margin: 0; padding: 0; }
+
+/* Important: Override any variant-specific navbar link styles for the dropdown items */
+.global-navbar .nav-dropdown a,
+.global-navbar.variant1 .nav-dropdown a,
+.global-navbar.variant2 .nav-dropdown a,
+.global-navbar.variant3 .nav-dropdown a { 
+  display: block !important; 
+  padding: 0.75rem 1rem !important; 
+  border-radius: 10px !important; 
+  font-weight: 500 !important; 
+  font-size: 0.95rem !important; 
+  color: #374151 !important; 
+  text-transform: none !important; 
+  letter-spacing: normal !important; 
+  border-bottom: none !important; 
+  text-align: left !important;
+}
+.global-navbar .nav-dropdown a:hover,
+.global-navbar.variant1 .nav-dropdown a:hover,
+.global-navbar.variant2 .nav-dropdown a:hover,
+.global-navbar.variant3 .nav-dropdown a:hover { 
+  background: #f3f4f6 !important; 
+  color: #111827 !important; 
+  border-bottom: none !important;
+}
+@keyframes dropIn { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: translateY(0); } }
+
+/* VARIANT 1 */
+.global-navbar.variant1 { background: rgba(255,255,255,0.95); backdrop-filter: blur(12px); border-bottom: 1px solid #e5e7eb; }
+.global-navbar.variant1 .navbar-brand span { font-weight: 800; font-family: 'Playfair Display', serif; font-size: 1.3rem; color: #111827; }
+.global-navbar.variant1 .navbar-links a { font-weight: 600; color: #4b5563; font-size: 0.85rem; }
+.global-navbar.variant1 .navbar-links a:hover, .global-navbar.variant1 .navbar-links a.active-link { color: #3b82f6; }
+.global-navbar.variant1 .nav-more-btn { color: #4b5563; }
+
+/* VARIANT 2 */
+.global-navbar.variant2 { background: rgba(253,253,253,0.95); backdrop-filter: blur(12px); font-family: 'Inter', sans-serif; border-bottom: 3px solid #8e44ad; }
+.global-navbar.variant2 .navbar-brand { display: flex; align-items: center; }
+.global-navbar.variant2 .v2-crest { background: #8e44ad; color: white; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 1.1rem; flex-shrink: 0; }
+.global-navbar.variant2 .navbar-brand span { font-family: 'Merriweather', serif; font-weight: 900; color: #2c3e50; font-size: 0.95rem; letter-spacing: 1px; }
+.global-navbar.variant2 .navbar-links a { font-size: 0.75rem; font-weight: 700; color: #7f8c8d; text-transform: uppercase; letter-spacing: 1.5px; border-bottom: 2px solid transparent; padding-bottom: 4px; }
+.global-navbar.variant2 .navbar-links a:hover, .global-navbar.variant2 .navbar-links a.active-link { color: #8e44ad; border-bottom-color: #8e44ad; }
+.global-navbar.variant2 .nav-more-btn { color: #7f8c8d; text-transform: uppercase; letter-spacing: 1px; font-size: 0.75rem; border-color: #bdc3c7; }
+
+/* VARIANT 3 */
+.global-navbar.variant3 { background: rgba(255,250,245,0.95); backdrop-filter: blur(12px); }
+.global-navbar.variant3 .navbar-brand span { font-size: 1.3rem; font-weight: 800; color: #1f2937; letter-spacing: -0.5px; }
+.global-navbar.variant3 .v3-dyn-accent { color: #f43f5e; }
+.global-navbar.variant3 .navbar-links a { font-weight: 700; color: #4b5563; font-size: 0.85rem; }
+.global-navbar.variant3 .navbar-links a:hover, .global-navbar.variant3 .navbar-links a.active-link { color: #06b6d4; }
+.global-navbar.variant3 .nav-more-btn { color: #4b5563; border-color: #e5e7eb; }
+
+/* MOBILE */
+@media (max-width: 992px) {
+  .navbar-container { padding: 0.75rem 1rem; }
+  .navbar-brand span { font-size: 0.95rem !important; max-width: 220px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; display: inline-block !important; }
+  .global-navbar.variant2 .v2-crest { width: 32px; height: 32px; font-size: 0.9rem; }
+  .hamburger-btn { display: block; }
+  .mobile-close-btn { display: block; }
+  .navbar-links { position: fixed; top: 0; right: -100%; width: 280px; height: 100vh; height: 100dvh; background: white; box-shadow: -10px 0 30px rgba(0,0,0,0.1); padding: 5rem 1.5rem 2rem; transition: right 0.4s cubic-bezier(0.77, 0, 0.175, 1); z-index: 1000; overflow-y: auto; }
+  .navbar-links.mobile-open { right: 0; }
+  .navbar-links ul { flex-direction: column; gap: 0.5rem; }
+  .navbar-links a { font-size: 1rem !important; display: block; padding: 0.75rem 0; text-transform: none !important; letter-spacing: 0 !important; border-bottom: 1px solid #f3f4f6 !important; }
+  .nav-more-wrapper { display: contents; }
+  .nav-more-btn { display: none; }
+  .nav-dropdown { position: static; display: block; box-shadow: none; padding: 0; background: transparent; }
+  .nav-dropdown li { list-style: none; }
+  .nav-dropdown a { padding: 0.75rem 0 !important; border-bottom: 1px solid #f3f4f6 !important; border-radius: 0 !important; }
+  .global-navbar.variant2 .navbar-links { background: #1a252f; }
+  .global-navbar.variant2 .navbar-links a { color: #ecf0f1 !important; border-color: #2c3e50 !important; }
+  .global-navbar.variant2 .mobile-close-btn { color: white; }
+  .global-navbar.variant2 .nav-dropdown a { color: #bdc3c7 !important; }
+  .global-navbar.variant3 .navbar-links { background: #fffaf5; }
+}

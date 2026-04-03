@@ -1,0 +1,33 @@
+.v1-notices-container { background: #fff; min-height: 100vh; font-family: 'Inter', sans-serif; }
+.v1-notices-main { max-width: 1000px; margin: 0 auto; padding: 5rem 2rem 8rem; }
+.v1-notices-header { text-align: center; margin-bottom: 3rem; }
+.v1-notices-header h1 { font-size: 3rem; font-family: 'Playfair Display', serif; margin-bottom: 0.5rem; }
+.v1-notices-header p { color: #6b7280; font-size: 1.1rem; }
+
+.v1-notices-filters { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; margin-bottom: 3rem; }
+.v1-filter-btn { padding: 0.6rem 1.5rem; border: 1px solid #e5e7eb; border-radius: 99px; background: #f8fafc; cursor: pointer; font-weight: 600; font-size: 0.85rem; text-transform: capitalize; transition: all 0.2s; }
+.v1-filter-btn.active, .v1-filter-btn:hover { background: #111827; color: white; border-color: #111827; }
+
+.v1-notices-list { display: flex; flex-direction: column; gap: 1rem; }
+.v1-notice-row { display: flex; align-items: center; gap: 1.5rem; padding: 1.5rem 2rem; background: #f8fafc; border-radius: 16px; border: 1px solid #e5e7eb; transition: all 0.3s; }
+.v1-notice-row:hover { border-color: #3b82f6; transform: translateX(5px); }
+.v1-notice-row.emergency { border-left: 4px solid #ef4444; background: #fef2f2; }
+.v1-notice-icon { color: #3b82f6; flex-shrink: 0; }
+.v1-notice-content { flex: 1; }
+.v1-notice-content h3 { font-size: 1.05rem; margin: 0 0 0.5rem; }
+.v1-notice-date { font-size: 0.85rem; color: #9ca3af; margin-right: 1rem; }
+.v1-notice-badge { display: inline-block; padding: 0.2rem 0.75rem; border-radius: 99px; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; background: #eff6ff; color: #3b82f6; }
+.v1-notice-badge.emergency { background: #fef2f2; color: #ef4444; }
+.v1-notice-badge.exam { background: #fef3c7; color: #d97706; }
+.v1-notice-badge.holiday { background: #ecfdf5; color: #10b981; }
+.v1-notice-badge.fee { background: #fce7f3; color: #ec4899; }
+.v1-notice-download { display: flex; align-items: center; gap: 0.5rem; padding: 0.5rem 1rem; background: transparent; border: 1px solid #e5e7eb; border-radius: 10px; cursor: pointer; font-weight: 600; font-size: 0.85rem; color: #4b5563; transition: all 0.2s; flex-shrink: 0; }
+.v1-notice-download:hover { background: #111827; color: white; border-color: #111827; }
+
+@media (max-width: 768px) {
+  .v1-notices-main { padding: 2.5rem 1.25rem 4rem; }
+  .v1-notices-header h1 { font-size: 2rem; }
+  .v1-notice-row { flex-direction: column; align-items: flex-start; padding: 1.25rem; }
+  .v1-notice-download { width: 100%; justify-content: center; }
+  .v1-filter-btn { padding: 0.5rem 1.2rem; font-size: 0.8rem; }
+}
